@@ -1,0 +1,5 @@
+
+AUTHENTICATION,3,2001,admin,192.0.2.15
+MALWARE,4,2002,Emotet,WORKSTATION-07,C:\Users\Public\suspicious.exe
+AUTHENTICATION,2,2003,jsmith,192.0.2.25
+MALWARE,1,2004,TestMalware,WORKSTATION-12,C:\Temp\test.exe

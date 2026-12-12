@@ -1,0 +1,6 @@
+/target/
+/triage_history.csv
+*.class
+/nbproject/private/
+.DS_Store
+Thumbs.db
